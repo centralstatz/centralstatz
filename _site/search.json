@@ -7,25 +7,60 @@
     "text": "Thank you for reaching out.\nThanks for reaching out. Your note goes directly to Alex, who will review it and respond by email.\nReturn to CentralStatz"
   },
   {
-    "objectID": "lab/index.html",
-    "href": "lab/index.html",
-    "title": "Better analytical ideas, made tangible.",
+    "objectID": "lab/projects/hospital-price-transparency-data/index.html",
+    "href": "lab/projects/hospital-price-transparency-data/index.html",
+    "title": "Making Hospital Price Disclosures Usable",
     "section": "",
-    "text": "CentralStatz Lab\n\n\n\n\nA focused space for exploring healthcare analytical problems and what becomes possible when implementation is no longer the primary constraint.\n\n\nEach project begins with a real analytical problem, not a basic technology demo. Rigorous reasoning defines the structure; rapid, AI-assisted development makes alternative ways of framing and solving it tangible early enough to test.\n\n\nExplore active projects Work with CentralStatz\n\n\n\n\n\nLAB / 001Current operating model\n\n\nWhat should analytical work make possible?\n\n\n\n01ReasonFrame the question\n\n\n02BuildMake it tangible\n\n\n03TestExpose it to reality\n\n\n\n↳ Building the idea makes it testable. It does not make it right."
+    "text": "Alex Zajichek"
   },
   {
-    "objectID": "lab/index.html#faster-implementation-changes-more-than-speed.",
-    "href": "lab/index.html#faster-implementation-changes-more-than-speed.",
-    "title": "Better analytical ideas, made tangible.",
-    "section": "Faster implementation changes more than speed.",
-    "text": "Faster implementation changes more than speed.\nAI-assisted development can reduce the distance between a well-reasoned healthcare problem and a working analytical system. More importantly, lower implementation cost expands the set of solutions worth considering before one structure becomes expensive to replace.\n\nThe goal is not maximum sophistication. It is less compromise for the wrong reasons. Statistical reasoning, domain expertise, validation, and judgment still determine what should be built."
+    "objectID": "lab/projects/hospital-price-transparency-data/index.html#why-this-matters",
+    "href": "lab/projects/hospital-price-transparency-data/index.html#why-this-matters",
+    "title": "Making Hospital Price Disclosures Usable",
+    "section": "Why this matters",
+    "text": "Why this matters\nHospital price transparency rules have made a large amount of pricing information public. Yet a published file is not automatically useful to a hospital leader, insurer, researcher, or patient. The files can be enormous, and one reported service may contain several codes, charge types, care settings, and payer arrangements. Pulling out a number without that surrounding information can give the wrong impression of what it represents.\nThe motivating question is practical: how do we turn a required disclosure into information someone can actually inspect and reason about? The answer starts with preserving what the hospital reported and how the pieces fit together. Interpretation and comparison come after that."
   },
   {
-    "objectID": "lab/index.html#lab-philosophy",
-    "href": "lab/index.html#lab-philosophy",
-    "title": "Better analytical ideas, made tangible.",
-    "section": "Structure Before Sophistication",
-    "text": "Structure Before Sophistication\nSophisticated-looking outputs are becoming easier to generate. Understanding the healthcare problem, defining what should be measured, making assumptions explicit, and determining how the work will be used are not.\nExpanded technical capability does not make complexity inherently better. A simple method is still the right method when it matches the question, data, and decision. Get the structure right first, then add complexity only where it improves the solution.\n\n\nClear questionsStart with the healthcare question and the decision it needs to support.\n\n\nDefensible logicMake definitions, metrics, assumptions, and analytical choices open to review.\n\n\nReproducible systemsBuild work that can be understood, repeated, and maintained.\n\n\nHonest boundariesMake uncertainty, limitations, and appropriate use part of the system."
+    "objectID": "lab/projects/hospital-price-transparency-data/index.html#what-the-project-does-today",
+    "href": "lab/projects/hospital-price-transparency-data/index.html#what-the-project-does-today",
+    "title": "Making Hospital Price Disclosures Usable",
+    "section": "What the project does today",
+    "text": "What the project does today\nThe technical implementation is cmsmrf, a free, open-source R package. Its package website is the main reference for installation, examples, and detailed documentation. The completed v0.0.1 release is available to install from GitHub; it has not been released on CRAN.\nFor the supported CMS Hospital Price Transparency JSON format, cmsmrf can give an analyst a quick overview of a local file, then turn one or more files into a database that remains available for later exploration. It keeps a service connected to its reported codes, charges, and payer terms, along with the source file they came from. It also records which files were processed and any consequential problems encountered during extraction.\nThe result is a structured starting point for asking questions of the published data. Analysts can use familiar R or database tools to explore it; other readers can use the resulting findings without having to work through the original files themselves."
+  },
+  {
+    "objectID": "lab/projects/hospital-price-transparency-data/index.html#why-keeping-context-changes-the-answer",
+    "href": "lab/projects/hospital-price-transparency-data/index.html#why-keeping-context-changes-the-answer",
+    "title": "Making Hospital Price Disclosures Usable",
+    "section": "Why keeping context changes the answer",
+    "text": "Why keeping context changes the answer\nA hospital file may report a gross charge, a discounted cash charge, a negotiated dollar amount, a percentage of another amount, or a pricing formula. These are different kinds of information. A percentage or formula is not a standalone dollar price, and a historical amount is not a quote for a future patient’s care.\nThe same billing code can also appear in more than one service or charge context. Care setting, billing class, payer, and plan can matter. cmsmrf keeps these disclosures connected in a database instead of flattening them into a single apparent “price per code.” That makes it easier to ask a careful question first: what exactly was published here?\nThis does not make every hospital’s disclosures directly comparable. It gives an analyst a more reliable foundation for investigating similarities, differences, and missing context before drawing conclusions."
+  },
+  {
+    "objectID": "lab/projects/hospital-price-transparency-data/index.html#a-real-example-with-aspirus-health-files",
+    "href": "lab/projects/hospital-price-transparency-data/index.html#a-real-example-with-aspirus-health-files",
+    "title": "Making Hospital Price Disclosures Usable",
+    "section": "A real example with Aspirus Health files",
+    "text": "A real example with Aspirus Health files\nThe package website includes an independent walkthrough using three publicly posted Aspirus Health hospital files. It shows how to find the published files, obtain them, inspect them, and extract them into one database. The article then explores the kinds of payer terms reported and shows why one billing code can lead to multiple service and charge contexts.\nThose observations describe the particular published files used in the tutorial. The three hospitals are examples, not a complete picture of Aspirus Health or a basis for ranking hospitals. The walkthrough uses public disclosures; it is not an Aspirus implementation or endorsement of the package."
+  },
+  {
+    "objectID": "lab/projects/hospital-price-transparency-data/index.html#what-this-could-help-people-do",
+    "href": "lab/projects/hospital-price-transparency-data/index.html#what-this-could-help-people-do",
+    "title": "Making Hospital Price Disclosures Usable",
+    "section": "What this could help people do",
+    "text": "What this could help people do\nFor a hospital or payer team, structured disclosures can make it easier to review what was published and how different reported terms are represented. For researchers and analysts, they can reduce the effort of getting from a large source file to questions about services, plans, and pricing methods. For leaders, that can mean a clearer discussion of what public price data can support and where it still needs expert interpretation.\nThe package does the access and structuring work. It does not certify whether a file meets CMS requirements, calculate a patient’s bill, normalize unlike charges into comparable prices, or produce a ready-made benchmarking report. Those questions require additional definitions, data, and judgment."
+  },
+  {
+    "objectID": "lab/projects/hospital-price-transparency-data/index.html#where-it-stands",
+    "href": "lab/projects/hospital-price-transparency-data/index.html#where-it-stands",
+    "title": "Making Hospital Price Disclosures Usable",
+    "section": "Where it stands",
+    "text": "Where it stands\nThe first release supports Hospital Price Transparency JSON schema V3.0.0 and can be installed from its GitHub v0.0.1 release. The public website provides a getting-started guide, the complete data-model guide, and the Aspirus walkthrough for readers who want to go deeper.\nThe next useful step is to try more published files and hear from people using this information: which questions become easier to answer, and where does the source still leave too much room for misinterpretation?"
+  },
+  {
+    "objectID": "lab/projects/hospital-price-transparency-data/index.html#participate",
+    "href": "lab/projects/hospital-price-transparency-data/index.html#participate",
+    "title": "Making Hospital Price Disclosures Usable",
+    "section": "Participate",
+    "text": "Participate\nIf you work with hospital price files—or rely on conclusions drawn from them—what would you need to know before trusting an analysis? Which distinctions are easy to lose, and which practical questions are still difficult to answer?\n\nExplore the package website\nRead the Aspirus example\nInstall the GitHub v0.0.1 release\nBrowse the source code\nDiscuss the project"
   },
   {
     "objectID": "index.html",
@@ -54,6 +89,27 @@
     "title": "Bring structure to difficult analytical problems.",
     "section": "Meet Alex Zajichek",
     "text": "Meet Alex Zajichek\nAlex is a statistician and data scientist in Central Wisconsin with more than a decade of experience working across healthcare research, analytics, and data science.\nHis work is especially grounded in healthcare, where messy systems, consequential decisions, and fragile metrics make sound analytical structure essential. Through CentralStatz, he helps teams and organizations build reproducible analytics, strengthen statistical reasoning, and create systems and processes that make complex questions easier to answer over time."
+  },
+  {
+    "objectID": "lab/index.html",
+    "href": "lab/index.html",
+    "title": "Better analytical ideas, made tangible.",
+    "section": "",
+    "text": "CentralStatz Lab\n\n\n\n\nA focused space for exploring healthcare analytical problems and what becomes possible when implementation is no longer the primary constraint.\n\n\nEach project begins with a real analytical problem, not a basic technology demo. Rigorous reasoning defines the structure; rapid, AI-assisted development makes alternative ways of framing and solving it tangible early enough to test.\n\n\nExplore active projects Work with CentralStatz\n\n\n\n\n\nLAB / 001Current operating model\n\n\nWhat should analytical work make possible?\n\n\n\n01ReasonFrame the question\n\n\n02BuildMake it tangible\n\n\n03TestExpose it to reality\n\n\n\n↳ Building the idea makes it testable. It does not make it right."
+  },
+  {
+    "objectID": "lab/index.html#faster-implementation-changes-more-than-speed.",
+    "href": "lab/index.html#faster-implementation-changes-more-than-speed.",
+    "title": "Better analytical ideas, made tangible.",
+    "section": "Faster implementation changes more than speed.",
+    "text": "Faster implementation changes more than speed.\nAI-assisted development can reduce the distance between a well-reasoned healthcare problem and a working analytical system. More importantly, lower implementation cost expands the set of solutions worth considering before one structure becomes expensive to replace.\n\nThe goal is not maximum sophistication. It is less compromise for the wrong reasons. Statistical reasoning, domain expertise, validation, and judgment still determine what should be built."
+  },
+  {
+    "objectID": "lab/index.html#lab-philosophy",
+    "href": "lab/index.html#lab-philosophy",
+    "title": "Better analytical ideas, made tangible.",
+    "section": "Structure Before Sophistication",
+    "text": "Structure Before Sophistication\nSophisticated-looking outputs are becoming easier to generate. Understanding the healthcare problem, defining what should be measured, making assumptions explicit, and determining how the work will be used are not.\nExpanded technical capability does not make complexity inherently better. A simple method is still the right method when it matches the question, data, and decision. Get the structure right first, then add complexity only where it improves the solution.\n\n\nClear questionsStart with the healthcare question and the decision it needs to support.\n\n\nDefensible logicMake definitions, metrics, assumptions, and analytical choices open to review.\n\n\nReproducible systemsBuild work that can be understood, repeated, and maintained.\n\n\nHonest boundariesMake uncertainty, limitations, and appropriate use part of the system."
   },
   {
     "objectID": "lab/projects/readmission-risk-pool-platform/index.html",

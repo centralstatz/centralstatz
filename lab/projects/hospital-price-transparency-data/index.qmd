@@ -1,0 +1,144 @@
+---
+title: "Making Hospital Price Disclosures Usable"
+canonical-url: "https://www.centralstatz.com/lab/projects/hospital-price-transparency-data/"
+title-block-style: none
+description: "A practical way to turn large, hard-to-read hospital price transparency files into connected data that can be explored without losing the meaning behind each reported charge."
+author: "Alex Zajichek"
+image: "architecture.svg"
+preview_alt: "Concept diagram showing published hospital price files becoming connected service, charge, and payer-term records that can be explored with their source context intact"
+category: "Healthcare price transparency"
+status: "Active Development"
+stage: "Validation"
+featured: true
+order: 5
+ownership: "Developed by Alex Zajichek at CentralStatz Statistical & Data Sciences LLC; CentralStatz holds copyright"
+source_type: "mixed"
+visual_type: "generated-concept"
+visual_is_concept: true
+visibility: "public"
+repository_url: "https://github.com/centralstatz/cmsmrf"
+project_url: "https://cmsmrf.centralstatz.com/"
+central_question: "How can people make sense of hospital price disclosures while keeping the service, charge, payer, and source context needed to interpret them correctly?"
+current_hypothesis: "Preserving the relationships and different forms of reported prices in a queryable database will make published disclosures easier to examine without turning unlike terms into misleading comparisons."
+current_state: "The installable GitHub v0.0.1 release of cmsmrf inspects supported CMS Hospital Price Transparency JSON v3 files and extracts one or more into a persistent relational database. The public package website includes guides and a worked example using three published Aspirus Health hospital files."
+latest_update: "Version 0.0.1 was released on GitHub on December 3, 2026, with the package website and its real-world Aspirus walkthrough available publicly. The package is not on CRAN."
+next_step: "Try additional published hospital files and gather user feedback about which disclosed relationships are hardest to interpret or use."
+limitations: "The first release supports Hospital Price Transparency JSON schema v3, not every CMS file format. Extraction does not certify compliance, make prices directly comparable, estimate patient bills, or answer a hospital's business questions on its own."
+looking_for: "Feedback from hospital, payer, research, and analytics readers on the questions they need to ask of published files and the context required to answer them responsibly"
+tags: [healthcare, price transparency, hospital pricing, CMS, open source, data access]
+format:
+  html:
+    toc: true
+    body-classes: lab-project-page
+---
+
+::: {.project-hero}
+
+<div class="section-kicker">Hospital price transparency · GitHub release available</div>
+
+# Making Hospital Price Disclosures Usable
+
+<p class="project-deck">Hospitals publish detailed price files, but opening a file is only the beginning. This project makes the disclosed information easier to examine while keeping the context that gives a reported charge its meaning.</p>
+
+<div class="project-hero-actions">
+  <a class="lab-button lab-button-primary" href="https://cmsmrf.centralstatz.com/">Explore the package website</a>
+  <a class="lab-button lab-button-secondary" href="https://cmsmrf.centralstatz.com/articles/aspirus.html">See the Aspirus example</a>
+</div>
+
+:::
+
+::: {.project-notebook}
+
+::: {.notebook-preview}
+
+<img src="architecture.svg" alt="Concept diagram showing published hospital price files becoming connected service, charge, and payer-term records that can be explored with their source context intact" loading="lazy">
+
+<span>Explanatory diagram · the package website shows the data model and a real-world example</span>
+
+:::
+
+::: {.notebook-grid}
+
+::: {.notebook-main}
+
+## Why this matters
+
+Hospital price transparency rules have made a large amount of pricing information public. Yet a published file is not automatically useful to a hospital leader, insurer, researcher, or patient. The files can be enormous, and one reported service may contain several codes, charge types, care settings, and payer arrangements. Pulling out a number without that surrounding information can give the wrong impression of what it represents.
+
+The motivating question is practical: **how do we turn a required disclosure into information someone can actually inspect and reason about?** The answer starts with preserving what the hospital reported and how the pieces fit together. Interpretation and comparison come after that.
+
+## What the project does today
+
+The technical implementation is [`cmsmrf`](https://github.com/centralstatz/cmsmrf), a free, open-source R package. Its [package website](https://cmsmrf.centralstatz.com/) is the main reference for installation, examples, and detailed documentation. The completed **v0.0.1 release is available to install from GitHub**; it has not been released on CRAN.
+
+For the supported CMS Hospital Price Transparency JSON format, `cmsmrf` can give an analyst a quick overview of a local file, then turn one or more files into a database that remains available for later exploration. It keeps a service connected to its reported codes, charges, and payer terms, along with the source file they came from. It also records which files were processed and any consequential problems encountered during extraction.
+
+The result is a structured starting point for asking questions of the published data. Analysts can use familiar R or database tools to explore it; other readers can use the resulting findings without having to work through the original files themselves.
+
+:::
+
+::: {.notebook-aside}
+
+### Project state
+
+**Available now**
+
+The GitHub v0.0.1 release, a public package website, example files, a documented data model, and a guide using published hospital disclosures.
+
+**Supported input**
+
+CMS Hospital Price Transparency JSON schema v3. The first release does not cover every CMS machine-readable file format.
+
+**Stage**
+
+Validation through working examples and further published-file use. A successful extraction is not a judgment about a hospital's compliance or the meaning of every price.
+
+**Next useful test**
+
+Examine more published files and learn which questions users can answer clearly from the structured data.
+
+**Useful participation**
+
+Questions and feedback from people who work with hospital pricing, coverage, quality, or public data.
+
+:::
+
+:::
+
+## Why keeping context changes the answer
+
+A hospital file may report a gross charge, a discounted cash charge, a negotiated dollar amount, a percentage of another amount, or a pricing formula. These are different kinds of information. A percentage or formula is not a standalone dollar price, and a historical amount is not a quote for a future patient's care.
+
+The same billing code can also appear in more than one service or charge context. Care setting, billing class, payer, and plan can matter. `cmsmrf` keeps these disclosures connected in a database instead of flattening them into a single apparent “price per code.” That makes it easier to ask a careful question first: *what exactly was published here?*
+
+This does not make every hospital's disclosures directly comparable. It gives an analyst a more reliable foundation for investigating similarities, differences, and missing context before drawing conclusions.
+
+## A real example with Aspirus Health files
+
+The package website includes an [independent walkthrough using three publicly posted Aspirus Health hospital files](https://cmsmrf.centralstatz.com/articles/aspirus.html). It shows how to find the published files, obtain them, inspect them, and extract them into one database. The article then explores the kinds of payer terms reported and shows why one billing code can lead to multiple service and charge contexts.
+
+Those observations describe the particular published files used in the tutorial. The three hospitals are examples, not a complete picture of Aspirus Health or a basis for ranking hospitals. The walkthrough uses public disclosures; it is not an Aspirus implementation or endorsement of the package.
+
+## What this could help people do
+
+For a hospital or payer team, structured disclosures can make it easier to review what was published and how different reported terms are represented. For researchers and analysts, they can reduce the effort of getting from a large source file to questions about services, plans, and pricing methods. For leaders, that can mean a clearer discussion of what public price data can support and where it still needs expert interpretation.
+
+The package does the access and structuring work. It does not certify whether a file meets CMS requirements, calculate a patient's bill, normalize unlike charges into comparable prices, or produce a ready-made benchmarking report. Those questions require additional definitions, data, and judgment.
+
+## Where it stands
+
+The first release supports Hospital Price Transparency JSON schema V3.0.0 and can be [installed from its GitHub v0.0.1 release](https://github.com/centralstatz/cmsmrf/releases/tag/v0.0.1). The public website provides a [getting-started guide](https://cmsmrf.centralstatz.com/articles/cmsmrf.html), the complete [data-model guide](https://cmsmrf.centralstatz.com/articles/data-model.html), and the Aspirus walkthrough for readers who want to go deeper.
+
+The next useful step is to try more published files and hear from people using this information: which questions become easier to answer, and where does the source still leave too much room for misinterpretation?
+
+## Participate
+
+If you work with hospital price files—or rely on conclusions drawn from them—what would you need to know before trusting an analysis? Which distinctions are easy to lose, and which practical questions are still difficult to answer?
+
+- [Explore the package website](https://cmsmrf.centralstatz.com/)
+- [Read the Aspirus example](https://cmsmrf.centralstatz.com/articles/aspirus.html)
+- [Install the GitHub v0.0.1 release](https://github.com/centralstatz/cmsmrf/releases/tag/v0.0.1)
+- [Browse the source code](https://github.com/centralstatz/cmsmrf)
+- [Discuss the project](mailto:alex@centralstatz.com?subject=Hospital%20Price%20Transparency%20Data)
+
+:::
