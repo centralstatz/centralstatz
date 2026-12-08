@@ -5,5 +5,14 @@
       "/lab/projects/readmission-risk-pool-platform/index.html",
       "/lab/projects/hospital-price-transparency-data/index.html"
     ]
+  },
+  {
+    "listing": "/blog/index.html",
+    "items": [
+      "/blog/i-am-not-data-driven/index.html",
+      "/blog/the-overlap-weight/index.html",
+      "/blog/quickly-removing-higher-order-aggregation-text-in-reactable/index.html",
+      "/blog/deriving-a-bernoulli-mle/index.html"
+    ]
   }
 ]

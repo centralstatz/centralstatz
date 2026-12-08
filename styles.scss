@@ -276,10 +276,41 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .lab-intro-note > span:not(:first-child) { display: block; margin-top: 1.5rem; }
 .lab-home #title-block-header { display: none; }
 
+/* Interior pages and historical writing use the same shared palette. */
+.content-page { width: min(1040px, calc(100% - 3rem)); min-height: 65vh; margin: 0 auto; padding: clamp(5rem, 9vw, 8rem) 0; }
+.content-page > h1 { margin: 1rem 0 1.5rem; font-size: clamp(3rem, 6vw, 5rem); line-height: 1; }
+.content-page > p { max-width: 760px; font-size: 1.1rem; }
+.content-page h2 { margin-top: 4rem; font-size: clamp(1.8rem, 3vw, 2.6rem); }
+.content-page-intro { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(240px, .7fr); gap: clamp(2rem, 6vw, 5rem); align-items: start; }
+.content-page-copy p:first-child { margin-top: 0; }
+.about-page-portrait { width: 100%; max-width: 350px; border: 1px solid $line; }
+.blog-home #title-block-header, .content-section #title-block-header { display: none; }
+.blog-home .quarto-post { padding: 1.5rem 0; border-bottom: 1px solid $line; }
+.blog-home .quarto-post:first-child { border-top: 1px solid $line; }
+.blog-home .quarto-post .listing-title { font-size: clamp(1.25rem, 2.5vw, 1.7rem); }
+.blog-home .quarto-post .listing-title a { color: $paper !important; }
+.blog-home .quarto-post .listing-title a:hover { color: white !important; }
+.blog-home .quarto-post .listing-description,
+.blog-home .quarto-post .listing-date,
+.blog-home .quarto-post .listing-author { color: #bfc2ba; }
+.blog-home .quarto-post .thumbnail img { border-radius: 2px; }
+.blog-article #quarto-content { overflow: visible; }
+.blog-article main.content { max-width: 900px; padding-bottom: 6rem; }
+.blog-article #title-block-header { padding-top: 3rem; border-bottom: 1px solid $line; }
+.blog-article #title-block-header .title { font-size: clamp(2.5rem, 5vw, 4.5rem); line-height: 1.07; }
+.blog-article main.content h1 { margin-top: 3.5rem; font-size: clamp(1.8rem, 3vw, 2.7rem); }
+.blog-article main.content h2 { margin-top: 2.8rem; font-size: clamp(1.5rem, 2.5vw, 2.2rem); }
+.blog-article main.content :is(p, li) { font-size: 1.03rem; line-height: 1.8; }
+.blog-article main.content :is(pre, table, .cell-output, .html-widget, .math, iframe) { max-width: 100%; }
+.blog-article main.content :is(pre, .cell-output) { overflow-x: auto; }
+.blog-article main.content img { max-width: 100%; height: auto; }
+.blog-article main.content .cell-output-display { overflow-x: auto; }
+.blog-article :is(.code-tools-button, details.code-fold summary) { color: #bfc2ba; }
+
 @media (max-width: 991px) {
   .navbar-collapse { padding: 1rem 0 1.5rem; }
   .navbar-nav:last-child .nav-link { display: inline-block; margin-top: .6rem; }
-  .hero-grid, .section-heading, .ai-layout, .about-grid, .contact-section { grid-template-columns: 1fr; }
+  .hero-grid, .section-heading, .ai-layout, .about-grid, .contact-section, .content-page-intro { grid-template-columns: 1fr; }
   .lab-hero { padding-top: 4rem; }
   .hero-instrument { max-width: 680px; transform: none; }
   .lab-project-card { grid-template-columns: 1fr; }
@@ -300,7 +331,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 }
 
 @media (max-width: 640px) {
-  .home-hero, .lab-hero, .lab-section, .contact-section, .project-hero, .project-notebook, .simple-page { width: min(100% - 2rem, 1240px); }
+  .home-hero, .lab-hero, .lab-section, .contact-section, .project-hero, .project-notebook, .simple-page, .content-page { width: min(100% - 2rem, 1240px); }
   .home-hero { padding: 3.5rem 0 4rem; }
   .home-hero-layout { gap: 2.5rem; }
   .home-hero-heading h1 { font-size: clamp(3rem, 15vw, 4.4rem); }

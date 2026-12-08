@@ -4,29 +4,36 @@ This repository contains the Quarto source for [CentralStatz Statistical & Data 
 
 ## Site architecture
 
-The root site presents CentralStatz’s advisory, analytical-leadership, systems-design, and implementation work. Its primary About and contact experiences remain anchored on the homepage.
+The root site presents CentralStatz’s advisory, analytical-leadership, systems-design, and implementation work. Services and Contact remain homepage anchors; `/about/` provides a dedicated professional biography while the homepage keeps a shorter introduction.
 
 CentralStatz Lab lives at `/lab/`. It is a complementary space for public analytical frameworks, methods, and prototypes. Lab project sources live at `lab/projects/<slug>/index.qmd` and render to `/lab/projects/<slug>/`.
 
-Both parts use one Quarto configuration, global navigation, footer, and shared `styles.scss`. Shared tokens and components live in that stylesheet; Lab-only components use `lab-` or project-specific classes. Any shared-style change should be checked on the root homepage, Lab homepage, and a project detail page.
+Blog articles live under `blog/<slug>/index.qmd`, the blog listing at `/blog/`, and the initial Publications page at `/publications/`. The site uses one Quarto configuration, global navigation, footer, and shared `styles.scss`. Shared tokens and components live in that stylesheet; Lab-only components use `lab-` or project-specific classes. Any shared-style change should be checked on the root homepage, Lab homepage, a project detail page, and a blog article.
 
 Shared company assets such as the logo and portrait live at the repository root. Lab-only visuals should live beside their project in `lab/projects/<slug>/`. Existing case-study assets remain beside their source pages under `case-studies/` and may be referenced by Lab projects when they are the genuine artifact.
 
 ## Preview and build
 
-Install Quarto 1.7 or newer, then run:
+Install Quarto 1.7 or newer. From the repository root, preview changes and render the complete site with the usual Quarto commands:
 
 ```sh
 quarto preview
-```
-
-Create the tracked production output in `_site/` with:
-
-```sh
 quarto render
 ```
 
-The integrated homepage no longer requires the former R/Leaflet map, so the site renders without R packages.
+Blog articles inherit `freeze: true` from `blog/_metadata.yml`. Whole-project renders reuse their saved computational results in `_freeze/`, so routine builds do not need the historical R packages. Project-level preview also reused those results at startup and while editing ordinary pages, shared styles, and the blog listing in local tests.
+
+Quarto can execute an individual frozen article when that article is rendered directly or changed while preview is running. A synthetic R article with an execution sentinel confirmed this for both metadata and prose edits. To change historical article text without running its code, stop preview, edit the article, run the whole-project `quarto render`, and restart preview. To update its computation intentionally, render that article with its required environment, inspect the output, and commit the regenerated freeze results and assets.
+
+`scripts/render-frozen-site` remains an optional migration check: it runs a whole-project render with blocking `R` and `Rscript` commands first on `PATH`. It detects attempts to invoke those executables in that shell; it is not a general execution sandbox or part of routine preview, rendering, or publishing.
+
+## Historical article freeze layout
+
+For an article at `blog/<slug>/index.qmd`, keep its saved execution results at `_freeze/blog/<slug>/index/`. Copy the corresponding article assets beside `index.qmd` and any required `_freeze/site_libs/` widget libraries. Do not copy legacy `_site/` HTML as source. The `blog/_metadata.yml` file sets `freeze: true` for whole-project renders. Preserve article slugs, dates, authors, source code, and complete frozen figure directories.
+
+An isolated Quarto 1.7.33 test confirmed that moving an article from `post/` to `blog/` together with its matching freeze directory preserves its token and figure without executing R during a whole-project render. The result also held when the HTML theme or description changed. A missing freeze result caused the optional R guard to fail. Check each newly migrated article's freeze results and assets before adding it to the site.
+
+The initial blog contains four published articles: `i-am-not-data-driven`, `deriving-a-bernoulli-mle`, `the-overlap-weight`, and `quickly-removing-higher-order-aggregation-text-in-reactable`. The latter two test saved R figures/results and a reactable widget. They replace the suggested COM-Poisson and Leaflet articles because those sources contain absolute local filesystem paths that should not be copied into the CentralStatz repository unchanged. Leaflet/crosstalk compatibility therefore remains untested in this pass. The article bodies and code of the four selected copies remain unchanged; only canonical URLs and feature-image alt metadata were added.
 
 ## Lab projects
 
@@ -42,6 +49,6 @@ Full evidence, privacy, stage, status, visual, and ingestion guidance is in `doc
 
 ## Routes and checks
 
-Primary routes are `/`, `/lab/`, `/lab/projects/<slug>/`, `/case-studies.html`, and `/thank-you.html`; Services, About, and Contact are root-homepage anchors. After structural changes, confirm generated files exist, inspect internal links and assets, run `git diff --check`, and check that rendered output contains no local filesystem paths.
+Primary current routes are `/`, `/lab/`, `/lab/projects/<slug>/`, `/blog/`, `/blog/<slug>/`, `/publications/`, `/about/`, and `/thank-you.html`; Services and Contact remain root-homepage anchors. After structural changes, confirm generated files exist, inspect internal links and assets, run `git diff --check`, and check that rendered output contains no local filesystem paths.
 
 See `docs/lab-subsite-integration.md` for the branch comparison and integration decisions.

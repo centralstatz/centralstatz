@@ -1,0 +1,22 @@
+---
+title: ""
+pagetitle: "Publications | CentralStatz"
+description: "Scientific publications and research contributions by Alex Zajichek."
+canonical-url: "https://www.centralstatz.com/publications/"
+format:
+  html:
+    page-layout: full
+    body-classes: content-section
+---
+
+::: {.content-page}
+
+<span class="section-index">Research / Alex Zajichek</span>
+
+# Scientific publications
+
+This section will collect Alex Zajichek's scientific publications and research contributions across his professional career. The work will be credited to its authors and to the institutions through which it was conducted.
+
+The complete bibliography is [available on Alex's existing professional site](https://www.zajichekstats.com/publications.html) while it is prepared for this section.
+
+:::

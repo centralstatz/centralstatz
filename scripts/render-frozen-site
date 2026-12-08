@@ -1,0 +1,17 @@
+#!/bin/sh
+set -eu
+
+repo_dir=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+guard_dir=$(mktemp -d "${TMPDIR:-/tmp}/centralstatz-render.XXXXXX")
+trap 'rm -rf "$guard_dir"' EXIT HUP INT TERM
+
+cat > "$guard_dir/Rscript" <<'GUARD'
+#!/bin/sh
+echo "R execution blocked: render the whole website with existing frozen results." >&2
+exit 93
+GUARD
+chmod +x "$guard_dir/Rscript"
+ln -s Rscript "$guard_dir/R"
+
+cd "$repo_dir"
+PATH="$guard_dir:$PATH" quarto render

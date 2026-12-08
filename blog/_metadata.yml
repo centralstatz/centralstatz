@@ -1,0 +1,4 @@
+freeze: true
+format:
+  html:
+    body-classes: blog-article

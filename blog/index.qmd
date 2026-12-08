@@ -1,0 +1,35 @@
+---
+title: ""
+pagetitle: "Blog | CentralStatz"
+description: "Writing by Alex Zajichek on statistical reasoning, healthcare analytics, and practical data science."
+canonical-url: "https://www.centralstatz.com/blog/"
+format:
+  html:
+    page-layout: full
+    body-classes: blog-home
+listing:
+  id: blog-listing
+  contents:
+    - "*/index.qmd"
+  type: default
+  sort: "date desc"
+  image-align: left
+  filter-ui: false
+  sort-ui: false
+  feed: true
+---
+
+::: {.content-page}
+
+<span class="section-index">Writing / Alex Zajichek</span>
+
+# Blog
+
+Statistical reasoning, healthcare analytics, software, and the questions that arise when analytical work meets practice. These articles retain their original dates and authorship.
+
+## Articles
+
+::: {#blog-listing}
+:::
+
+:::

@@ -1,0 +1,36 @@
+---
+title: ""
+pagetitle: "About Alex Zajichek | CentralStatz"
+description: "About Alex Zajichek, the statistician and data scientist behind CentralStatz."
+canonical-url: "https://www.centralstatz.com/about/"
+format:
+  html:
+    page-layout: full
+    body-classes: content-section
+---
+
+::: {.content-page}
+
+<span class="section-index">About / CentralStatz</span>
+
+# Alex Zajichek
+
+::: {.content-page-intro}
+
+::: {.content-page-copy}
+
+Alex is a statistician and data scientist in Central Wisconsin with more than a decade of experience across healthcare research, analytics, and data science. He operates CentralStatz as an independent analytical advisory and implementation practice.
+
+His work centers on sound statistical reasoning, reproducible workflows, and systems that help people make sense of difficult data problems. Through CentralStatz, he works with teams and organizations to evaluate the problem, design an appropriate approach, and build what the work requires.
+
+Alex has worked in healthcare research and analytics at Cleveland Clinic and Aspirus Health, and in advanced analytics at Sentry Insurance. He holds an MS in Statistics from the University of Iowa and a BS in Statistics from the University of Wisconsin–La Crosse. These roles and research contributions belong to their respective institutions; they are part of his professional background, not CentralStatz client work.
+
+Explore [Alex's writing](/blog/), [CentralStatz Lab](/lab/), or [start a conversation](/#contact).
+
+:::
+
+<img class="about-page-portrait" src="/ai-headshot.png" alt="Portrait of Alex Zajichek, owner of CentralStatz">
+
+:::
+
+:::

@@ -38,7 +38,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-bc185b5c5bdbcb35c2eb49d8a876ef70.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-b21789bc6d16205ed8b3a81fa60665ee.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-caeb7fbc48d9082d41df124eb36fe060.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -162,12 +162,20 @@ window.Quarto = {
 <span class="menu-text">Services</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../#about"> 
-<span class="menu-text">About</span></a>
-  </li>  
-  <li class="nav-item">
     <a class="nav-link" href="../lab/"> 
 <span class="menu-text">Lab</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../blog/"> 
+<span class="menu-text">Blog</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../publications/"> 
+<span class="menu-text">Publications</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../about/"> 
+<span class="menu-text">About</span></a>
   </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
@@ -516,12 +524,14 @@ Test an artifact, question an assumption, offer methodological perspective, or b
 <script>
 (() => {
   const path = window.location.pathname.replace(/index\.html$/, '');
-  const section = path.startsWith('/lab/') ? 'lab' : (path === '/' ? 'home' : null);
+  const sections = ['/lab/', '/blog/', '/publications/', '/about/'];
+  const section = sections.find(candidate => path.startsWith(candidate)) || (path === '/' ? '/' : null);
   if (!section) return;
 
   document.querySelectorAll('.navbar-nav .nav-link').forEach(link => {
-    const target = new URL(link.href, window.location.href).pathname.replace(/index\.html$/, '');
-    const active = section === 'lab' ? target === '/lab/' : target === '/';
+    const target = new URL(link.href, window.location.href);
+    const targetPath = target.pathname.replace(/index\.html$/, '');
+    const active = !target.hash && targetPath === section;
     link.classList.toggle('active', active);
     if (active) link.setAttribute('aria-current', 'page');
     else link.removeAttribute('aria-current');
@@ -934,7 +944,7 @@ Test an artifact, question an assumption, offer methodological perspective, or b
 <p>© 2026 CentralStatz Statistical &amp; Data Sciences LLC · Wausau, Wisconsin</p>
 </div>   
     <div class="nav-footer-center">
-<p><a href="../">Home</a> · <a href="../#services">Services</a> · <a href="../#about">About</a> · <a href="../#contact">Contact</a> · <a href="../lab/">Lab</a></p>
+<p><a href="../">Home</a> · <a href="../#services">Services</a> · <a href="../lab/">Lab</a> · <a href="../blog/">Blog</a> · <a href="../publications/">Publications</a> · <a href="../about/">About</a> · <a href="../#contact">Contact</a></p>
 </div>
     <div class="nav-footer-right">
 <div class="footer-icons">

@@ -9,7 +9,11 @@ CentralStatz Statistical & Data Sciences LLC is one cohesive website with two co
 
 The Lab is not a separate company or brand, and the root site is not a prototype gallery. Preserve the CentralStatz logo, legal identity, charcoal/gold/blue palette, and “Structure Before Sophistication” philosophy.
 
-The site is built with Quarto. Global configuration and navigation are in `_quarto.yml`; the advisory homepage is `index.qmd`; the Lab home is `lab/index.qmd`; Lab projects live at `lab/projects/<slug>/index.qmd`; their cards use `_templates/project-card.ejs.md`; shared styling is in `styles.scss`; tracked output is `_site/`.
+The site is built with Quarto. Global configuration and navigation are in `_quarto.yml`; the advisory homepage is `index.qmd`; the Lab home is `lab/index.qmd`; Lab projects live at `lab/projects/<slug>/index.qmd`; their cards use `_templates/project-card.ejs.md`; historical blog articles live at `blog/<slug>/index.qmd`; shared styling is in `styles.scss`; tracked output is `_site/`.
+
+## Historical blog execution
+
+Use `quarto preview` for routine development and `quarto render` for a complete site build. Blog articles inherit `freeze: true` from `blog/_metadata.yml`. The saved output for `blog/<slug>/index.qmd` lives at `_freeze/blog/<slug>/index/`; keep its figures and required `_freeze/site_libs/` widget assets with it. Whole-project renders reuse frozen results. Editing a frozen computational article during preview, or rendering it individually, can execute its code even for a prose or metadata edit; this was verified with a synthetic R execution sentinel. For text-only changes without re-execution, stop preview, edit, render the whole project, then restart preview. For intentional computation updates, render the article with its dependencies and preserve the regenerated freeze output. `scripts/render-frozen-site` is an optional R/Rscript invocation check for article migration, not the routine build command. See `README.md` for details.
 
 ## Content boundaries
 
@@ -45,7 +49,7 @@ Before handoff:
 
 1. Run `scripts/validate-lab-projects`.
 2. Run `scripts/test-lab-project-tools` when ingestion structure or utilities change.
-3. Run `quarto render`.
+3. Run `quarto render` for a whole-project render.
 4. Verify `/`, `/lab/`, every `/lab/projects/<slug>/`, case studies, and `/thank-you.html`.
 5. Inspect representative root, Lab, and project pages visually at desktop and narrow widths where practical.
 6. Check local assets, internal links and anchors, canonical URLs, headings, alt text, form labels, keyboard behavior, focus, and reduced motion.
