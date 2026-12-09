@@ -1,0 +1,39 @@
+---
+title: ""
+pagetitle: "Historical presentations and projects | CentralStatz"
+description: "Presentations and project documents from Alexander Zajichek's earlier professional, academic, and collaborative work."
+canonical-url: "https://www.centralstatz.com/archive/"
+format:
+  html:
+    page-layout: full
+    body-classes: content-section
+---
+
+::: {.content-page}
+
+<span class="section-index">Professional archive / Alexander Zajichek</span>
+
+# Historical presentations and projects
+
+These presentations and documents preserve work from their original professional, academic, and collaborative contexts. The original authors and institutions retain credit for that work.
+
+## Presentations
+
+- **The Statistics Before the Statistics: Realizing It Was Never Just About the Math** — Alex Zajichek, September 30, 2026; Kattan Symposium, Cleveland Clinic. [View slides](/archive/presentations/statistics-before-the-statistics/slides.html).
+- **Toggling Between Traditional and Chat-Based Data Filters in Shiny** — Alex Zajichek, May 7, 2026; R/Medicine 2026, Cleveland Clinic. [View slides](/archive/presentations/toggling-between-traditional-and-chat-based-data-filters/slides.html) · [presentation video](https://www.youtube.com/watch?v=fcTKGXL7tNM).
+- **riskcalc.org: A Repository of Risk Calculators for Medical Decision Making** — Alex Zajichek, June 12, 2025; R/Medicine 2025, Cleveland Clinic. [View slides](/archive/presentations/riskcalc-a-repository-of-risk-calculators-for-medical-decision-making/slides.html) · [presentation video](https://www.youtube.com/watch?v=4mo5V_rjUhM) · [additional video](https://www.youtube.com/watch?v=zUS89jbF0Jg).
+- **The value of open-source: Leveraging free, code-first tools to iterate toward advanced analytics** — Alex Zajichek, February 27, 2025; AI Innovations at Work Conference, Cleveland Clinic. [View slides](/archive/presentations/the-value-of-open-source/slides.html) · [presentation video](https://www.youtube.com/watch?v=CECjcQ2hMb0).
+
+## Historical project documents
+
+- **An analysis of binary classification methods via simulation and application** — Brandon Bergerud, Jeff Hajewski, Sam Justice, Tyler Olson, and Alex Zajichek; 2016. [Paper](/archive/projects/an-analysis-of-binary-classification-methods-via-simulation-and-application/final_report.pdf).
+- **An assessment of non-traditional regression models for count data** — Alex Zajichek; 2018. [Slides](/archive/projects/an-assessment-of-non-traditional-regression-models-for-count-data/NonTraditionalCountRegression.pdf).
+- **Estimating player contribution in hockey with regularized logistic regression** — Alex Zajichek; 2017. [Slides](/archive/projects/estimating-player-contribution-in-hockey/hockeyPresentation.pdf) · [original paper](https://arxiv.org/pdf/1209.5026).
+- **Gibbs sampler in Python with R and OpenBUGS comparisons** — Tyler Olson and Alex Zajichek; 2016. [Slides](/archive/projects/gibbs-sampler-in-python/GIBBS-presentation.pdf) · [paper](/archive/projects/gibbs-sampler-in-python/writeUp.pdf).
+- **An introduction to SQL Server, RODBC, and ggplot2 with PITCHf/x data** — Sam Justice, Tyler Olson, and Alex Zajichek; 2015. [Slides](/archive/projects/introduction-to-sql-server-rodbc-ggplot2-with-pitchfx-data/projectSlides.pdf).
+- **Midwest home price index vs. national average from 1991-2016** — Alex Zajichek; 2017. [Slides](/archive/projects/midwest-home-price-index/AlexZajichek-ProjectSlides.pdf) · [paper](/archive/projects/midwest-home-price-index/AlexZajichek-ProjectPaper.pdf).
+- **Modeling the probability of an NHL goal for player placement strategy: A naive (Bayes') approach** — Alex Zajichek; 2017. [Slides](/archive/projects/modeling-probability-of-nhl-goal/slides.pdf) · [paper](/archive/projects/modeling-probability-of-nhl-goal/CreativeComponent-AlexZajichek.pdf) · [Shiny app source](https://github.com/zajichek/scripts/tree/main/NHL%20Shot%20Probability%20(Masters%20Project)/NHLShiny).
+- **Predicting the 2016 NCAA men's basketball tournament** — Tyler Olson, Tom Tran, and Alex Zajichek; 2016. [Slides](/archive/projects/predicting-the-2016-ncaa-mens-basketball-tournament/projectslides.pdf) · [paper](/archive/projects/predicting-the-2016-ncaa-mens-basketball-tournament/MarchMadnessReport.pdf).
+- **JNaiveBayes: An R package implementing the Naive Bayes text classifier in Java** — Tyler Olson and Alex Zajichek; 2017. [Paper](/archive/projects/JNaiveBayes/JNaiveBayes.pdf) · [package source](https://github.com/zajichek/scripts/tree/main/JNaiveBayes-package/JNaiveBayes).
+
+:::

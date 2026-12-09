@@ -59,13 +59,13 @@ My software work ranges from current CentralStatz projects to earlier individual
 
 ## Presentations and earlier work
 
-- **The Statistics Before the Statistics: Realizing It Was Never Just About the Math** (September 30, 2026). [Slides on the legacy site](https://www.zajichekstats.com/presentations/statistics-before-the-statistics/slides.html).
-- **Toggling Between Traditional and Chat-Based Data Filters in Shiny** (May 7, 2026), presented at R/Medicine 2026. [Presentation video](https://www.youtube.com/watch?v=fcTKGXL7tNM) · [slides on the legacy site](https://www.zajichekstats.com/presentations/toggling-between-traditional-and-chat-based-data-filters/slides.html).
-- **riskcalc.org: A Repository of Risk Calculators for Medical Decision Making** (June 12, 2025), presented at R/Medicine 2025 in the Cleveland Clinic context. [Presentation video](https://www.youtube.com/watch?v=4mo5V_rjUhM) · [slides on the legacy site](https://www.zajichekstats.com/presentations/riskcalc-a-repository-of-risk-calculators-for-medical-decision-making/slides.html).
-- **The value of open-source: Leveraging free, code-first tools to iterate toward advanced analytics** (February 27, 2025). [Presentation video](https://www.youtube.com/watch?v=CECjcQ2hMb0) · [slides on the legacy site](https://www.zajichekstats.com/presentations/the-value-of-open-source/slides.html).
+- **The Statistics Before the Statistics: Realizing It Was Never Just About the Math** (September 30, 2026). [Slides](/archive/presentations/statistics-before-the-statistics/slides.html).
+- **Toggling Between Traditional and Chat-Based Data Filters in Shiny** (May 7, 2026), presented at R/Medicine 2026. [Presentation video](https://www.youtube.com/watch?v=fcTKGXL7tNM) · [slides](/archive/presentations/toggling-between-traditional-and-chat-based-data-filters/slides.html).
+- **riskcalc.org: A Repository of Risk Calculators for Medical Decision Making** (June 12, 2025), presented at R/Medicine 2025 in the Cleveland Clinic context. [Presentation video](https://www.youtube.com/watch?v=4mo5V_rjUhM) · [slides](/archive/presentations/riskcalc-a-repository-of-risk-calculators-for-medical-decision-making/slides.html).
+- **The value of open-source: Leveraging free, code-first tools to iterate toward advanced analytics** (February 27, 2025). [Presentation video](https://www.youtube.com/watch?v=CECjcQ2hMb0) · [slides](/archive/presentations/the-value-of-open-source/slides.html).
 - **A journey through Statistical Rethinking** (January 10, 2025). [Working book](https://zajichek.github.io/statistical_rethinking/) · [source code](https://github.com/zajichek/statistical_rethinking).
 
-Earlier academic and independent projects also cover statistical modeling, sports analytics, and computational methods. The [legacy project archive](https://www.zajichekstats.com/presentations.html) preserves their presentation pages; [my GitHub profile](https://github.com/zajichek) holds code for selected work. Their long-term home can be considered separately.
+Earlier academic and independent projects also cover statistical modeling, sports analytics, and computational methods. The [historical project archive](/archive/) preserves selected slides and documents; [my GitHub profile](https://github.com/zajichek) holds code for selected work.
 
 To discuss an analytical problem, [start a conversation](/#contact) or write to [alex@centralstatz.com](mailto:alex@centralstatz.com).
 

@@ -12,6 +12,8 @@ Blog articles live under `blog/<slug>/index.qmd`, the blog listing at `/blog/`, 
 
 Shared company assets such as the logo and portrait live at the repository root. Lab-only visuals should live beside their project in `lab/projects/<slug>/`. Existing case-study assets remain beside their source pages under `case-studies/` and may be referenced by Lab projects when they are the genuine artifact.
 
+Historical slides and project PDFs live under `archive/`. The four slide decks are preserved as rendered HTML with their local assets and libraries; `_quarto.yml` copies them as static resources during an ordinary render. Their original Quarto source, supporting files, and available frozen results are retained under `archive-source/`, which is excluded from the website render. The small `/archive/` index links the public materials without adding a primary navigation item.
+
 ## Preview and build
 
 Install Quarto 1.7 or newer. From the repository root, preview changes and render the complete site with the usual Quarto commands:

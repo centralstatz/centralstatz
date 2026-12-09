@@ -2,13 +2,20 @@ project:
   type: website
   render:
     - "*.qmd"
+    - "archive/index.qmd"
     - "lab/**/*.qmd"
     - "blog/**/*.qmd"
     - "publications/**/*.qmd"
     - "about/**/*.qmd"
     - "case-studies/**/*.qmd"
     - "!drafts/**"
+    - "!archive-source/**"
     - "!tests/**"
+  resources:
+    - "archive/presentations/**"
+    - "archive/projects/**"
+    - "archive/site_libs/**"
+    - "archive/favicon.png"
 
 website:
   title: "CentralStatz Statistical & Data Sciences LLC"
