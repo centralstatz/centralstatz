@@ -138,6 +138,8 @@ Alex is a statistician and data scientist in Central Wisconsin with more than a 
 
 His work is especially grounded in healthcare, where messy systems, consequential decisions, and fragile metrics make sound analytical structure essential. Through CentralStatz, he helps teams and organizations build reproducible analytics, strengthen statistical reasoning, and create systems and processes that make complex questions easier to answer over time.
 
+[More about Alex's background and work](/about/).
+
 :::
 
 ::: {.about-image}
