@@ -35,12 +35,9 @@ I founded CentralStatz as an independent practice for statistical advice, analyt
 
 ## Professional experience
 
-These roles span clinical research, healthcare data science, and insurance analytics. They describe work in those organizations, not CentralStatz engagements.
+My professional experience spans clinical research, health-system quality and analytics, and insurance. I currently work as a research data scientist at Cleveland Clinic, where I also previously worked as a biostatistician. At Aspirus Health, I worked in health-system data science and quality; at Sentry Insurance, I worked in advanced analytics.
 
-- **Cleveland Clinic** — Research Data Scientist, February 2023–present (as listed in the legacy professional profile).
-- **Aspirus Health** — Data Scientist, November 2020–June 2023.
-- **Sentry Insurance** — Advanced Analytics Modeler, December 2019–November 2020.
-- **Cleveland Clinic** — Biostatistician, August 2017–December 2019.
+Working across these settings has shaped how I approach analytical problems: the method needs to fit the question, the data, and the decisions people actually face. That perspective informs how I connect statistical reasoning with practical implementation through CentralStatz.
 
 ## Education
 

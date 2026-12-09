@@ -26,8 +26,12 @@ ul.task-list li input[type="checkbox"] {
 
 
 <script src="../../../site_libs/quarto-nav/quarto-nav.js"></script>
-<link href="../../../logo_background.png" rel="icon" type="image/png">
 <script src="../../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../../">
+<link href="../../../logo_background.png" rel="icon" type="image/png">
 <script src="../../../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../../../site_libs/quarto-html/popper.min.js"></script>
@@ -37,8 +41,20 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-dark-bc185b5c5bdbcb35c2eb49d8a876ef70.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-b207b3673aeeb9fe9a48b0e6dd4957e0.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
+<link href="../../../site_libs/bootstrap/bootstrap-53ad2437ff8888ed9fafd95bf5396adb.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
 <script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
   "language": {
     "search-no-results-text": "No results",
     "search-matching-documents-text": "matching documents",
@@ -87,6 +103,7 @@ gtag('config', 'G-GQTNSLKV9S', { 'anonymize_ip': true});
     <img src="../../../logo.png" alt="" class="navbar-logo">
     </a>
   </div>
+            <div id="quarto-search" class="" title="Search"></div>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
@@ -172,10 +189,11 @@ Readmission risk changes after discharge. Readmission Risk Pool helps an organiz
 <p>Hospitals may have a readmission score when a patient leaves, but that score cannot show what happens next. Time passes, new information arrives, and some patients are readmitted or die. A care team needs to know what the remaining risk looks like <strong>now</strong>, not only what it looked like at discharge.</p>
 <p>The information is often fragmented, too. People doing follow-up may see one picture, analysts another, and quality or executive leaders a third. The long-term idea behind Readmission Risk Pool (RRP) is to connect those views so decisions about individual patients and the hospital-wide picture can be understood together.</p>
 <p>I began exploring that idea several years ago. The <a href="https://www.centralstatz.com/blog/managing-the-readmission-risk-pool/">original 2024 article</a> explains the practical problem that started it.</p>
+<p>The later <a href="../../../blog/readmission-risk-pool-platform/">account of the platform’s development</a> explains how the original <code>readmit</code> tools evolved into the present risk-pool approach.</p>
 </section>
 <section id="what-is-available-today" class="level2">
 <h2 class="anchored" data-anchor-id="what-is-available-today">What is available today</h2>
-<p>RRP is now implemented and distributed as the open-source <a href="https://CRAN.R-project.org/package=readmit"><code>readmit</code> R package</a>. Version 1.0.0 is the first major public release. Its <a href="https://readmit.centralstatz.com/">package website</a> is the main place for setup instructions, the application preview, a simulated-hospital walkthrough, and technical reference material.</p>
+<p>RRP is now implemented and distributed as the open-source <a href="https://CRAN.R-project.org/package=readmit"><code>readmit</code> R package</a>. Version 1.0.0 marked the platform’s first major public release. Its <a href="https://readmit.centralstatz.com/">package website</a> is the main place for current setup instructions, the application preview, a simulated-hospital walkthrough, and technical reference material.</p>
 <p>With <code>readmit</code>, an analyst or developer can create an ordinary project owned by their organization. The project includes places to connect local source data, provide a local risk method, and customize its Shiny application. At chosen times after discharge, RRP assesses eligible patients, saves the results, and prepares views of current remaining risk, recorded changes in risk, and a summary of the assessment.</p>
 <p>This is a working analytical foundation. The supplied application lets a user explore the risk pool and recorded trajectories. It is not yet a care-management task list or a hospital executive reporting system; those broader uses remain questions for practical testing and local implementation.</p>
 </section>
@@ -183,7 +201,7 @@ Readmission risk changes after discharge. Readmission Risk Pool helps an organiz
 <section id="project-state" class="level3 notebook-aside">
 <h3 class="anchored" data-anchor-id="project-state">Project state</h3>
 <p><strong>Available now</strong></p>
-<p><code>readmit</code> 1.0.0 on CRAN, a public package website, a project initializer, repeated assessments, retained history, derived views, and a project-owned application.</p>
+<p><code>readmit</code> on CRAN, a public package website, a project initializer, repeated assessments, retained history, derived views, and a project-owned application.</p>
 <p><strong>Stage</strong></p>
 <p>Validation of practical use and local methods. Package availability does not establish clinical validity or use in a hospital.</p>
 <p><strong>What the organization supplies</strong></p>

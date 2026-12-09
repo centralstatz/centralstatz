@@ -92,6 +92,8 @@ It is easy to focus on the output first. But the output is only as useful as the
   <div><strong>Appropriate tools</strong><span>Use sophistication only where the problem earns it.</span></div>
 </div>
 
+For a deeper exploration of this way of thinking, read Alex's article [What decision are we trying to make, anyway?](/blog/what-decision-are-we-trying-to-make/).
+
 :::
 
 :::
@@ -116,7 +118,9 @@ The CentralStatz Lab is where ideas are developed into prototypes, frameworks, a
 
 <span>CURRENT AREAS OF EXPLORATION</span>
 
-Readmission risk trajectories
+[Readmission risk trajectories](/lab/projects/readmission-risk-pool-platform/).
+
+[Healthcare price transparency](/lab/projects/hospital-price-transparency-data/).
 
 :::
 
@@ -138,7 +142,7 @@ Alex is a statistician and data scientist in Central Wisconsin with more than a 
 
 His work is especially grounded in healthcare, where messy systems, consequential decisions, and fragile metrics make sound analytical structure essential. Through CentralStatz, he helps teams and organizations build reproducible analytics, strengthen statistical reasoning, and create systems and processes that make complex questions easier to answer over time.
 
-[More about Alex's background and work](/about/).
+Explore Alex's [professional background and work](/about/) and [scientific publications](/publications/).
 
 :::
 

@@ -26,7 +26,7 @@ website:
   description: "Analytical advising, systems design, and implementation for teams navigating difficult data problems."
   open-graph: true
   twitter-card: true
-  search: false
+  search: true
   page-footer:
     left: "© 2026 CentralStatz Statistical & Data Sciences LLC · Wausau, Wisconsin"
     center: |

@@ -20,8 +20,8 @@ repository_url: "https://github.com/centralstatz/readmit"
 project_url: "https://readmit.centralstatz.com/"
 central_question: "Can a hospital keep an honest, current picture of who remains at risk of readmission, while retaining its own data, risk method, and decisions about follow-up?"
 current_hypothesis: "Repeated assessments using information available at each point in follow-up, with an inspectable history and shared views, can make changing readmission risk more useful than a discharge-time score alone."
-current_state: "readmit 1.0.0 is available on CRAN. It creates organization-owned RRP projects, runs repeated risk assessments using locally supplied data mapping and risk logic, retains the results, and produces current-risk, trajectory, and operational-summary views in a project-owned application."
-latest_update: "The first major public release, readmit 1.0.0, was published on CRAN on November 4, 2026, with a package website, getting-started guide, and simulated-hospital walkthrough."
+current_state: "readmit is available on CRAN. It creates organization-owned RRP projects, runs repeated risk assessments using locally supplied data mapping and risk logic, retains the results, and produces current-risk, trajectory, and operational-summary views in a project-owned application."
+latest_update: "Following its first major public release in November 2026, readmit is available on CRAN with a package website, getting-started guide, and simulated-hospital walkthrough."
 next_step: "Put the released workflow in front of hospital analysts and care-management teams to test which views and explanations help them use changing risk responsibly."
 limitations: "The package does not include a clinically validated prediction model or a ready connection to hospital data. Its examples are simulated; clinical performance, effects on care, and production suitability depend on local evaluation and governance."
 looking_for: "Feedback from hospital analysts, care-management teams, quality leaders, and methodologists on the risk question, the current views, and what a practical follow-up workflow would need"
@@ -69,9 +69,11 @@ The information is often fragmented, too. People doing follow-up may see one pic
 
 I began exploring that idea several years ago. The [original 2024 article](https://www.centralstatz.com/blog/managing-the-readmission-risk-pool/) explains the practical problem that started it.
 
+The later [account of the platform's development](/blog/readmission-risk-pool-platform/) explains how the original `readmit` tools evolved into the present risk-pool approach.
+
 ## What is available today
 
-RRP is now implemented and distributed as the open-source [`readmit` R package](https://CRAN.R-project.org/package=readmit). Version 1.0.0 is the first major public release. Its [package website](https://readmit.centralstatz.com/) is the main place for setup instructions, the application preview, a simulated-hospital walkthrough, and technical reference material.
+RRP is now implemented and distributed as the open-source [`readmit` R package](https://CRAN.R-project.org/package=readmit). Version 1.0.0 marked the platform's first major public release. Its [package website](https://readmit.centralstatz.com/) is the main place for current setup instructions, the application preview, a simulated-hospital walkthrough, and technical reference material.
 
 With `readmit`, an analyst or developer can create an ordinary project owned by their organization. The project includes places to connect local source data, provide a local risk method, and customize its Shiny application. At chosen times after discharge, RRP assesses eligible patients, saves the results, and prepares views of current remaining risk, recorded changes in risk, and a summary of the assessment.
 
@@ -85,7 +87,7 @@ This is a working analytical foundation. The supplied application lets a user ex
 
 **Available now**
 
-`readmit` 1.0.0 on CRAN, a public package website, a project initializer, repeated assessments, retained history, derived views, and a project-owned application.
+`readmit` on CRAN, a public package website, a project initializer, repeated assessments, retained history, derived views, and a project-owned application.
 
 **Stage**
 

@@ -1,7 +1,7 @@
 ---
 title: ""
 pagetitle: "Publications | CentralStatz"
-description: "A bibliography of clinical and healthcare research from Alexander Zajichek's previous professional site."
+description: "Scientific publications and collaborative research contributions from Alex Zajichek's professional career."
 canonical-url: "https://www.centralstatz.com/publications/"
 format:
   html:
@@ -15,11 +15,9 @@ format:
 
 # Publications
 
-This bibliography preserves the publication collection from Alexander Zajichek's previous professional site. Author lists and bibliographic details are retained. The work belongs to its listed authors and institutions; it was not produced through CentralStatz consulting.
+A collection of scientific publications and collaborative research contributions from my professional career, spanning clinical research, statistical methodology, and healthcare analytics.
 
 ## Clinical and healthcare research
-
-Alex's professional experience includes research roles at Cleveland Clinic. The source bibliography does not specify institutional affiliation for every entry, so the publications are organized here by their shared research context and year rather than assigning individual papers to an employer.
 
 ### 2026
 
