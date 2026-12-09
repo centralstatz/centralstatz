@@ -9,10 +9,41 @@
   {
     "listing": "/blog/index.html",
     "items": [
+      "/blog/readmission-risk-pool-platform/index.html",
+      "/blog/what-if-implementation-is-no-longer-a-constraint/index.html",
       "/blog/i-am-not-data-driven/index.html",
+      "/blog/the-worst-lead-in-hockey/index.html",
+      "/blog/getting-started-with-the-hhs-medicaid-spending-dataset/index.html",
+      "/blog/conceptualizing-the-readmission-risk-pool/index.html",
+      "/blog/investigating-a-hospital-specific-report/index.html",
+      "/blog/introducing-the-readmit-r-package/index.html",
+      "/blog/ai-assisted-shiny-development-in-positron/index.html",
+      "/blog/the-question-is-not-if-but-how-much/index.html",
+      "/blog/building-an-llm-powered-shiny-app-for-hospital-readmissions/index.html",
+      "/blog/making-an-ai-statistical-consultant/index.html",
+      "/blog/what-decision-are-we-trying-to-make/index.html",
+      "/blog/reconciling-regression-equation-spline-terms/index.html",
+      "/blog/can-you-have-a-model-without-data/index.html",
+      "/blog/you-should-have-a-data-science-blog/index.html",
+      "/blog/low-cost-ways-to-build-and-deploy-apps/index.html",
+      "/blog/managing-the-readmission-risk-pool/index.html",
+      "/blog/how-to-assess-the-proportional-odds-assumption/index.html",
+      "/blog/simple-example-why-statistical-significance-is-insufficient/index.html",
+      "/blog/ways-to-ensure-success-of-statistical-project/index.html",
+      "/blog/quantum-entanglement-from-statistical-perspective/index.html",
+      "/blog/on-the-creation-of-classical-statistics/index.html",
+      "/blog/statistical-significance-is-insignificant/index.html",
       "/blog/the-overlap-weight/index.html",
       "/blog/quickly-removing-higher-order-aggregation-text-in-reactable/index.html",
-      "/blog/deriving-a-bernoulli-mle/index.html"
+      "/blog/nesting-with-tidyr/index.html",
+      "/blog/some-takeaways-from-effective-data-storytelling/index.html",
+      "/blog/the-evasive-spline/index.html",
+      "/blog/deriving-a-bernoulli-mle/index.html",
+      "/blog/statistical-rethinking-2023-class-notes/index.html",
+      "/blog/reactable-javascript/index.html",
+      "/blog/filterable-maps/index.html",
+      "/blog/com-poisson-regression/index.html",
+      "/blog/a-look-at-collider-bias/index.html"
     ]
   }
 ]

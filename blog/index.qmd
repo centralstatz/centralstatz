@@ -16,7 +16,8 @@ listing:
   image-align: left
   filter-ui: false
   sort-ui: false
-  feed: true
+  feed:
+    items: 100
 ---
 
 ::: {.content-page}

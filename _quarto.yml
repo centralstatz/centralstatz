@@ -7,6 +7,7 @@ project:
     - "publications/**/*.qmd"
     - "about/**/*.qmd"
     - "case-studies/**/*.qmd"
+    - "!drafts/**"
     - "!tests/**"
 
 website:

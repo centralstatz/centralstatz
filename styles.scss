@@ -331,6 +331,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 }
 
 @media (max-width: 640px) {
+  .blog-article #title-block-header .title { font-size: clamp(1.9rem, 8vw, 2.3rem); line-height: 1.12; }
   .home-hero, .lab-hero, .lab-section, .contact-section, .project-hero, .project-notebook, .simple-page, .content-page { width: min(100% - 2rem, 1240px); }
   .home-hero { padding: 3.5rem 0 4rem; }
   .home-hero-layout { gap: 2.5rem; }

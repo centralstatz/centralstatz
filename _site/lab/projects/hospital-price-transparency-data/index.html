@@ -19,7 +19,7 @@ div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
   width: 0.8em;
-  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
 </style>
@@ -37,7 +37,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-dark-bc185b5c5bdbcb35c2eb49d8a876ef70.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-ab602470898af2bdfdc0feb382275bfc.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
+<link href="../../../site_libs/bootstrap/bootstrap-62fd43f5a25e488792d182e9a9122dfc.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -93,35 +93,35 @@ gtag('config', 'G-GQTNSLKV9S', { 'anonymize_ip': true});
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
-    <a class="nav-link" href="../../../">
+    <a class="nav-link" href="../../../"> 
 <span class="menu-text">Home</span></a>
-  </li>
+  </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../../../#services">
+    <a class="nav-link" href="../../../#services"> 
 <span class="menu-text">Services</span></a>
-  </li>
+  </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../../../lab/">
+    <a class="nav-link" href="../../../lab/"> 
 <span class="menu-text">Lab</span></a>
-  </li>
+  </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../../../blog/">
+    <a class="nav-link" href="../../../blog/"> 
 <span class="menu-text">Blog</span></a>
-  </li>
+  </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../../../publications/">
+    <a class="nav-link" href="../../../publications/"> 
 <span class="menu-text">Publications</span></a>
-  </li>
+  </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../../../about/">
+    <a class="nav-link" href="../../../about/"> 
 <span class="menu-text">About</span></a>
-  </li>
+  </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
-    <a class="nav-link" href="../../../#contact">
+    <a class="nav-link" href="../../../#contact"> 
 <span class="menu-text">Contact</span></a>
-  </li>
+  </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
@@ -134,7 +134,7 @@ gtag('config', 'G-GQTNSLKV9S', { 'anonymize_ip': true});
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-
+        
     </div>
 <!-- main -->
 <main class="content column-page" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"><h1 class="title display-7">Making Hospital Price Disclosures Usable</h1></header>
@@ -258,7 +258,7 @@ Hospitals publish detailed price files, but opening a file is only the beginning
     anchorJS.add('.anchored');
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
-        if (clz.startsWith('code-annotation-')) {
+        if (clz.startsWith('code-annotation-')) {                     
           return true;
         }
       }
@@ -278,11 +278,11 @@ Hospitals publish detailed price files, but opening a file is only the beginning
         button.setAttribute("data-bs-toggle", "tooltip");
         button.setAttribute("data-bs-placement", "left");
         button.setAttribute("data-bs-title", "Copied!");
-        tooltip = new bootstrap.Tooltip(button,
-          { trigger: "manual",
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
             customClass: "code-copy-button-tooltip",
             offset: [0, -8]});
-        tooltip.show();
+        tooltip.show();    
       }
       setTimeout(function() {
         if (tooltip) {
@@ -358,7 +358,7 @@ Hospitals publish detailed price files, but opening a file is only the beginning
       if (onUntriggerFn) {
         config.onUntrigger = onUntriggerFn;
       }
-      window.tippy(el, config);
+      window.tippy(el, config); 
     }
     const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
     for (var i=0; i<noterefs.length; i++) {
@@ -433,7 +433,7 @@ Hospitals publish detailed price files, but opening a file is only the beginning
       tippyHover(xref, undefined, function(instance) {
         instance.disable();
         let url = xref.getAttribute('href');
-        let hash = undefined;
+        let hash = undefined; 
         if (url.startsWith('#')) {
           hash = url;
         } else {
@@ -461,7 +461,7 @@ Hospitals publish detailed price files, but opening a file is only the beginning
               if (note !== null) {
                 const html = processXRef(id, note);
                 instance.setContent(html);
-              }
+              } 
             }).finally(() => {
               instance.enable();
               instance.show();
@@ -485,7 +485,7 @@ Hospitals publish detailed price files, but opening a file is only the beginning
               }
               const html = processXRef(null, note);
               instance.setContent(html);
-            }
+            } 
           }).finally(() => {
             instance.enable();
             instance.show();
@@ -525,7 +525,7 @@ Hospitals publish detailed price files, but opening a file is only the beginning
               height = bottom - top;
             }
             if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it
+              // cook up a div (if necessary) and position it 
               let div = window.document.getElementById("code-annotation-line-highlight");
               if (div === null) {
                 div = window.document.createElement("div");
@@ -651,7 +651,7 @@ Hospitals publish detailed price files, but opening a file is only the beginning
   <div class="nav-footer">
     <div class="nav-footer-left">
 <p>© 2026 CentralStatz Statistical &amp; Data Sciences LLC · Wausau, Wisconsin</p>
-</div>
+</div>   
     <div class="nav-footer-center">
 <p><a href="../../../">Home</a> · <a href="../../../#services">Services</a> · <a href="../../../lab/">Lab</a> · <a href="../../../blog/">Blog</a> · <a href="../../../publications/">Publications</a> · <a href="../../../about/">About</a> · <a href="../../../#contact">Contact</a></p>
 </div>

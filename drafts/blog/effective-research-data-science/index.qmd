@@ -1,0 +1,26 @@
+---
+title: "Operational versus research data science"
+description: "These are treated differently, but they shouldn't be."
+author: "Alex Zajichek"
+date: "1/10/2025"
+image: "feature.png"
+categories:
+  - Project Management
+  - Research
+format:
+  html:
+    code-fold: true
+    code-tools: true
+draft: true
+---
+
+Should the way we approach a data science problem be different in a business/operational/pragmatic context versus it being under the guise of "research"?
+
+No. They are the same thing.
+
+Then why do we do it?
+
+* The reason is simple: make better decisions for patients to get better outcomes
+* Sounds like contradiction, but the less we focus on publishing, the better research we will have
+
+![](process.png)

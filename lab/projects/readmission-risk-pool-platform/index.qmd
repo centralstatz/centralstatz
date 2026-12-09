@@ -67,7 +67,7 @@ Hospitals may have a readmission score when a patient leaves, but that score can
 
 The information is often fragmented, too. People doing follow-up may see one picture, analysts another, and quality or executive leaders a third. The long-term idea behind Readmission Risk Pool (RRP) is to connect those views so decisions about individual patients and the hospital-wide picture can be understood together.
 
-I began exploring that idea several years ago. The [original 2024 article](https://www.zajichekstats.com/post/managing-the-readmission-risk-pool/) explains the practical problem that started it.
+I began exploring that idea several years ago. The [original 2024 article](https://www.centralstatz.com/blog/managing-the-readmission-risk-pool/) explains the practical problem that started it.
 
 ## What is available today
 
@@ -147,7 +147,7 @@ What should someone doing readmission follow-up be able to understand each morni
 - [Explore the RRP website and guides](https://readmit.centralstatz.com/)
 - [Install `readmit` from CRAN](https://CRAN.R-project.org/package=readmit)
 - [Browse the implementation on GitHub](https://github.com/centralstatz/readmit)
-- [Read the original practical framework](https://www.zajichekstats.com/post/managing-the-readmission-risk-pool/)
+- [Read the original practical framework](https://www.centralstatz.com/blog/managing-the-readmission-risk-pool/)
 - [Discuss the project](mailto:alex@centralstatz.com?subject=Readmission%20Risk%20Pool%20Platform)
 
 :::

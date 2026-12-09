@@ -431,7 +431,7 @@ We've [established](#trueoverlapweight) that the overlap weights are quantities 
 population |> select(zage, male, zincome, A, time, status)
 ```
 
-Our goal is to obtain patient-specific probabilities of receiving treatment _A_. We'll estimate this with a [logistic regression](https://en.wikipedia.org/wiki/Logistic_regression) model, but we'll allow for some flexibility in the shape of the relationships between the continuous variables (age and income) and the outcome with the use of [restricted cubic splines](https://www.nature.com/articles/s41409-019-0679-x) (see my [other post](https://www.zajichekstats.com/post/the-evasive-spline/) for another explanation):
+Our goal is to obtain patient-specific probabilities of receiving treatment _A_. We'll estimate this with a [logistic regression](https://en.wikipedia.org/wiki/Logistic_regression) model, but we'll allow for some flexibility in the shape of the relationships between the continuous variables (age and income) and the outcome with the use of [restricted cubic splines](https://www.nature.com/articles/s41409-019-0679-x) (see my [other post](https://www.centralstatz.com/blog/the-evasive-spline/) for another explanation):
 
 ```{r}
 # Fit the propensity score model
@@ -1049,7 +1049,7 @@ If we could compare the worlds in which we observe all patients under each treat
 
 ## Our estimate of the treatment effect {#estimatedhazardratio}
 
-Finally, we can obtain our estimate of the treatment effect using only the observable quantities we have in our data set, which is what we would have in a real-life analysis. Similar to the [previous section](##truehazardratio), we are just fitting a Cox model with the treatment as a covariate. Except this time we only observe one outcome per patient as a result of the treatment they [actually received](#treatmentassignment), and use the [_estimated_ overlap weight](#estimatedoverlapweight) to balance the confounding factors (age, sex, and income). We will also use [robust](https://rdrr.io/cran/survival/man/coxph.html) standard error estimates.
+Finally, we can obtain our estimate of the treatment effect using only the observable quantities we have in our data set, which is what we would have in a real-life analysis. Similar to the [previous section](#truehazardratio), we are just fitting a Cox model with the treatment as a covariate. Except this time we only observe one outcome per patient as a result of the treatment they [actually received](#treatmentassignment), and use the [_estimated_ overlap weight](#estimatedoverlapweight) to balance the confounding factors (age, sex, and income). We will also use [robust](https://rdrr.io/cran/survival/man/coxph.html) standard error estimates.
 
 ```{r}
 # Fit the model

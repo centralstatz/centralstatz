@@ -126,7 +126,7 @@ summary_dat <-
 summary_dat
 ```
 
-Now we're ready to build the table (note the use of the [`zildge::rectbl_agg_wtd()`](https://github.com/zajichek/zildge/blob/main/R/rectbl_agg_wtd.R) function to compute the weighted average, see [my other post](https://www.zajichekstats.com/post/reactable-javascript/) for more information about this).
+Now we're ready to build the table (note the use of the [`zildge::rectbl_agg_wtd()`](https://github.com/zajichek/zildge/blob/main/R/rectbl_agg_wtd.R) function to compute the weighted average, see [my other post](https://www.centralstatz.com/blog/reactable-javascript/) for more information about this).
 
 ```{r}
 reactable(
