@@ -11,7 +11,7 @@ format:
 
 ::: {.content-page}
 
-<span class="section-index">Research / Alexander Zajichek</span>
+<span class="section-index">Research / Alex Zajichek</span>
 
 # Publications
 
