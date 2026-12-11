@@ -2,3 +2,4 @@ freeze: true
 format:
   html:
     body-classes: blog-article
+    include-after-body: "../_includes/blog-subscribe.html"

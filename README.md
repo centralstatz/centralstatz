@@ -39,6 +39,10 @@ The blog contains all 35 historical published articles. The four representative 
 
 The complete historical blog is now under `blog/<slug>/`. Unpublished drafts remain under `drafts/blog/<slug>/` with `draft: true`; the project render configuration excludes `drafts/` so `quarto render` produces no public draft pages. To inspect one intentionally, preview its source directly with `quarto preview drafts/blog/<slug>/index.qmd`. This single-document preview shows the draft content outside the full site layout and writes temporary `index.html` and `index_files/` beside the draft; remove them afterward. To publish a draft later, move its directory into `blog/`, remove `draft: true`, add its CentralStatz canonical URL, and review any required frozen output and assets before a whole-project render.
 
+## Email subscription
+
+`/subscribe/` is the permanent signup URL. It and the Blog listing contain the existing MailerLite inline form. Both pages load `_includes/mailerlite-head.html`; the form placeholder uses `data-form="mftqti"`. The homepage and shared footer link to `/subscribe/`. `blog/_metadata.yml` adds `_includes/blog-subscribe.html` after published article content, so future Blog articles inherit the invitation without article-specific markup; the Blog listing hides that invitation because it already has the inline form. Maintain form design, subscriber settings, and confirmation behavior in MailerLite. Keep the loader limited to pages with inline forms, and use the ordinary whole-project `quarto render` to propagate shared changes while reusing frozen article results.
+
 ## Lab projects
 
 The Lab homepage listing reads project front matter and uses `_templates/project-card.ejs.md`. To add a project:
@@ -53,6 +57,6 @@ Full evidence, privacy, stage, status, visual, and ingestion guidance is in `doc
 
 ## Routes and checks
 
-Primary current routes are `/`, `/lab/`, `/lab/projects/<slug>/`, `/blog/`, `/blog/<slug>/`, `/publications/`, `/about/`, and `/thank-you.html`; Services and Contact remain root-homepage anchors. After structural changes, confirm generated files exist, inspect internal links and assets, run `git diff --check`, and check that rendered output contains no local filesystem paths.
+Primary current routes are `/`, `/lab/`, `/lab/projects/<slug>/`, `/blog/`, `/blog/<slug>/`, `/publications/`, `/about/`, `/subscribe/`, and `/thank-you.html`; Services and Contact remain root-homepage anchors. After structural changes, confirm generated files exist, inspect internal links and assets, run `git diff --check`, and check that rendered output contains no local filesystem paths.
 
 See `docs/lab-subsite-integration.md` for the branch comparison and integration decisions.

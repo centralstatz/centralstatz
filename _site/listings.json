@@ -1,12 +1,5 @@
 [
   {
-    "listing": "/lab/index.html",
-    "items": [
-      "/lab/projects/readmission-risk-pool-platform/index.html",
-      "/lab/projects/hospital-price-transparency-data/index.html"
-    ]
-  },
-  {
     "listing": "/blog/index.html",
     "items": [
       "/blog/readmission-risk-pool-platform/index.html",
@@ -44,6 +37,13 @@
       "/blog/filterable-maps/index.html",
       "/blog/com-poisson-regression/index.html",
       "/blog/a-look-at-collider-bias/index.html"
+    ]
+  },
+  {
+    "listing": "/lab/index.html",
+    "items": [
+      "/lab/projects/readmission-risk-pool-platform/index.html",
+      "/lab/projects/hospital-price-transparency-data/index.html"
     ]
   }
 ]

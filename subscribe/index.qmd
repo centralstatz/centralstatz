@@ -1,0 +1,29 @@
+---
+title: ""
+pagetitle: "Subscribe | CentralStatz"
+description: "Subscribe to weekly perspectives on healthcare analytics, statistical reasoning, and ongoing work at CentralStatz."
+canonical-url: "https://www.centralstatz.com/subscribe/"
+format:
+  html:
+    page-layout: full
+    body-classes: content-section subscribe-page
+    include-in-header: "../_includes/mailerlite-head.html"
+---
+
+::: {.content-page}
+
+<span class="section-index">Email / CentralStatz</span>
+
+# Email from CentralStatz
+
+Short perspectives and observations about analytical work, including healthcare analytics, statistical reasoning, existing writing, Lab developments, and software. Sent generally once a week; a new article is not required for each email.
+
+::: {.subscription-embed}
+<div class="ml-embedded" data-form="mftqti"></div>
+
+<p class="subscription-fallback">If the form does not load, <a href="https://dashboard.mailerlite.com/forms/1517199/154300987644839168/share">subscribe using the hosted form</a>.</p>
+:::
+
+<p class="subscription-disclosure">MailerLite manages these subscriptions. You can unsubscribe at any time using the link in an email.</p>
+
+:::

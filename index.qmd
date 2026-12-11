@@ -158,6 +158,15 @@ Explore Alex's [professional background and work](/about/) and [scientific publi
 
 :::
 
+<section class="home-subscribe" aria-labelledby="home-subscribe-heading">
+<div>
+<span class="section-index">Email / CentralStatz</span>
+<h2 id="home-subscribe-heading">Stay connected</h2>
+<p>Receive weekly perspectives on healthcare analytics, statistical reasoning, and ongoing work at CentralStatz.</p>
+</div>
+<a class="lab-button lab-button-secondary" href="/subscribe/">Subscribe</a>
+</section>
+
 ::: {.contact-section #contact}
 
 <div class="contact-intro">
