@@ -212,10 +212,11 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .form-explainer { min-height: 46px; display: inline-flex; align-items: center; padding: .35rem .25rem; color: $muted; background: none; border: 0; text-decoration: underline; text-underline-offset: .2em; font-size: .76rem; }
 .contact-direct { grid-column: 2; margin: -2rem 0 0; font-size: .8rem; }
 
-.modal[hidden] { display: none; }
-.modal { position: fixed; inset: 0; z-index: 2000; display: grid; place-items: center; padding: 1rem; background: rgba(0,0,0,.78); }
-.modal-content { width: min(580px, 100%); padding: 2rem; background: $surface-raised; border: 1px solid rgba($gold-bright,.5); box-shadow: 0 30px 100px rgba(0,0,0,.5); }
-.close-modal { float: right; width: 42px; height: 42px; color: $paper; background: transparent; border: 1px solid $line; font-size: 1.4rem; }
+/* Keep the homepage contact dialog separate from Quarto's source-code modal. */
+#submissionModal[hidden] { display: none; }
+#submissionModal { position: fixed; inset: 0; z-index: 2000; display: grid; place-items: center; padding: 1rem; background: rgba(0,0,0,.78); }
+#submissionModal .modal-content { width: min(580px, 100%); padding: 2rem; background: $surface-raised; border: 1px solid rgba($gold-bright,.5); box-shadow: 0 30px 100px rgba(0,0,0,.5); }
+#submissionModal .close-modal { float: right; width: 42px; height: 42px; color: $paper; background: transparent; border: 1px solid $line; font-size: 1.4rem; }
 .modal-open { overflow: hidden; }
 
 .project-hero { padding: 7rem 0 4rem; border-bottom: 1px solid $line; }
