@@ -56,4 +56,6 @@ Before handoff:
 7. Check rendered files for absolute local paths.
 8. Run `git diff --check`.
 
-Do not commit, push, or modify the source branches unless explicitly requested.
+## Git workflow
+
+Do not create new Git branches unless explicitly requested by the user. Perform fixes, enhancements, and other development work on the currently active branch by default. Do not commit or push unless explicitly requested. During Lab ingestion, do not modify external source branches unless explicitly requested.
