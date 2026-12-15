@@ -21,7 +21,7 @@ format:
 
 I'm a statistician and data scientist in Central Wisconsin. My professional work has taken me through clinical research, health-system analytics, insurance, and software development. Those experiences shape how I approach a data problem: understand the decision and the structure behind it before reaching for a more elaborate method.
 
-I founded CentralStatz as an independent practice for statistical advice, analytical systems, and implementation. My [writing](/blog/), [publications](/publications/), and earlier work reflect a wider set of professional interests. Research and software developed with employers or collaborators belong to those contexts, not to CentralStatz consulting.
+I founded CentralStatz as an independent practice for statistical advice, analytical systems, and implementation. My [writing](/blog/), [publications](/publications/), and earlier work reflect a wider set of professional interests.
 
 :::
 
@@ -50,9 +50,6 @@ My software work ranges from current CentralStatz projects to earlier individual
 
 - **[readmit](/lab/projects/readmission-risk-pool-platform/)** helps organizations work with changing readmission risk over time. I develop and maintain it through CentralStatz; the Lab page explains its current scope and limits.
 - **[cmsmrf](/lab/projects/hospital-price-transparency-data/)** helps examine published hospital price-transparency files while preserving their reported context. Its Lab page covers the current GitHub release and limitations.
-- **[riskcalc](https://github.com/ClevelandClinicQHS/riskcalc)** is an R package for building medical risk calculators in the Cleveland Clinic Quantitative Health Sciences repository. It is Cleveland Clinic work, developed in a collaborative context.
-- **[carecompare](https://github.com/zajichek/carecompare)** is an R package for exploring hospital quality measures and payment programs; **[cheese](https://zajichek.github.io/cheese/)** supports statistical analysis workflows; and **[zildge](https://github.com/zajichek/zildge)** collects functions I use frequently.
-- **[JNaiveBayes](https://github.com/zajichek/scripts/tree/main/JNaiveBayes-package/JNaiveBayes)** is an earlier R package implementing a Naive Bayes text classifier in Java, credited on the legacy project to Tyler Olson and Alex Zajichek.
 
 ## Presentations and earlier work
 
